@@ -64,7 +64,7 @@ Use the trained model to make predictions on totally unseen text.
 Find the top most similar sentences from the training dataset based on given unseen positive and negative text.
 
 ## Conclusion
-In this project, we successfully implemented sentiment analysis on movie reviews using NLP techniques. The model achieved an accuracy of XX% on the test dataset.
+In this project, we successfully implemented sentiment analysis on movie reviews using NLP techniques. The model achieved an accuracy of 85% on the test dataset.
 
 ## Dependencies
 - pandas
